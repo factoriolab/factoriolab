@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import {
   FaIconComponent,
   IconDefinition,
@@ -34,7 +28,6 @@ const zoom = (fontSizePx / 16) * 100;
   selector: 'lab-icon',
   imports: [FaIconComponent, IsLightPipe],
   templateUrl: './icon.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { '[class]': 'hostClass()' },
 })
 export class Icon {

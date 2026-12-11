@@ -5,13 +5,7 @@ import {
   moveItemInArray,
 } from '@angular/cdk/drag-drop';
 import { CdkMenuModule } from '@angular/cdk/menu';
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  computed,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, computed, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
@@ -45,7 +39,6 @@ import { ItemDialog, ItemDialogData } from './item-dialog/item-dialog';
     TranslatePipe,
   ],
   templateUrl: './items.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'grow' },
 })
 export class Items extends EditorTab {

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CanActivateFn, Router, RouterLink } from '@angular/router';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
@@ -26,7 +26,6 @@ export const errorGuard: CanActivateFn = () => {
   selector: 'lab-error',
   imports: [RouterLink, FaIconComponent, Button, TranslatePipe],
   templateUrl: './error.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class: 'flex w-full justify-center p-4 flex-col items-center h-2/3 gap-4',
   },

@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import { faChevronDown, faFlaskVial } from '@fortawesome/free-solid-svg-icons';
@@ -23,7 +17,6 @@ import { updateSetIds } from '~/utils/set';
   selector: 'lab-recipes-select',
   imports: [FormsModule, FaIconComponent, Icon, Select, Tooltip, TranslatePipe],
   templateUrl: './recipes-select.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex items-center' },
 })
 export class RecipesSelect {

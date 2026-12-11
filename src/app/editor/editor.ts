@@ -1,10 +1,5 @@
 import { Dialog } from '@angular/cdk/dialog';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { RouterLinkWithHref, RouterOutlet } from '@angular/router';
 import {
   faBoxesStacked,
@@ -42,7 +37,6 @@ import { exportIcons } from './image.utils';
   selector: 'lab-editor',
   imports: [RouterOutlet, Button, Tabs, TranslatePipe, RouterLinkWithHref],
   templateUrl: './editor.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class: 'px-1 sm:px-3 lg:px-6 pt-1 sm:pt-3 flex grow flex-col gap-2 h-full',
   },

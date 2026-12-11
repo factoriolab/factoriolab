@@ -1,5 +1,5 @@
 import { KeyValuePipe } from '@angular/common';
-import { ChangeDetectionStrategy, Component, computed } from '@angular/core';
+import { Component, computed } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { faXmark } from '@fortawesome/free-solid-svg-icons';
 
@@ -20,7 +20,6 @@ import { toOptions } from '../object-utils';
     EditorMultiselect,
   ],
   templateUrl: './limitations.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Limitations extends EditorTab {
   protected readonly faXmark = faXmark;

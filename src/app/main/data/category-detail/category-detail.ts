@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed } from '@angular/core';
+import { Component, computed } from '@angular/core';
 
 import { CollectionTable } from '~/components/collection-table/collection-table';
 import { Category } from '~/data/schema/category';
@@ -11,7 +11,6 @@ import { DetailBase } from '../detail-base';
   selector: 'lab-category-detail',
   imports: [CollectionTable, TranslatePipe, Detail],
   templateUrl: './category-detail.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CategoryDetail extends DetailBase<Category> {
   protected readonly obj = computed(

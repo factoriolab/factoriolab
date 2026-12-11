@@ -4,12 +4,7 @@ import {
   moveItemInArray,
 } from '@angular/cdk/drag-drop';
 import { CdkMenuModule } from '@angular/cdk/menu';
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
@@ -50,7 +45,6 @@ function emptyQuality(): QualityJson {
     TranslatePipe,
   ],
   templateUrl: './qualities.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Qualities extends EditorTab {
   private readonly cd = inject(ChangeDetectorRef);

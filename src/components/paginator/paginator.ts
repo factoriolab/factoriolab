@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  input,
-  model,
-} from '@angular/core';
+import { Component, computed, input, model } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   faAngleLeft,
@@ -27,7 +21,6 @@ type PaginatorButton = 'first' | 'previous' | 'next' | 'last';
   selector: 'lab-paginator',
   imports: [FormsModule, Button, Select, TranslatePipe],
   templateUrl: './paginator.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex w-full items-center justify-center gap-2' },
 })
 export class Paginator {

@@ -1,5 +1,4 @@
 import {
-  ChangeDetectionStrategy,
   Component,
   computed,
   inject,
@@ -44,7 +43,6 @@ import { PercentPadPipe } from './percent-pad-pipe';
     IsPowerPipe,
   ],
   templateUrl: './detail-row.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: '*:bg-gray-950/75' },
 })
 export class DetailRow {

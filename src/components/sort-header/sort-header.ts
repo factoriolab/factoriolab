@@ -1,11 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  input,
-  model,
-  output,
-} from '@angular/core';
+import { Component, computed, input, model, output } from '@angular/core';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
   faArrowDownWideShort,
@@ -27,7 +20,6 @@ import { Ripple } from '../ripple/ripple';
   exportAs: 'labSortHeader',
   imports: [FaIconComponent, Button, Tooltip, TranslatePipe, Ripple],
   templateUrl: './sort-header.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'cursor-pointer overflow-hidden select-none hover:bg-gray-800 has-[button:hover]:bg-transparent p-0',

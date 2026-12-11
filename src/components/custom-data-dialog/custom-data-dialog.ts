@@ -1,5 +1,5 @@
 import { DialogRef } from '@angular/cdk/dialog';
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { faCheck, faXmark } from '@fortawesome/free-solid-svg-icons';
 import chroma from 'chroma-js';
@@ -17,7 +17,6 @@ import { DialogData } from '../dialog/dialog';
   selector: 'lab-custom-data-dialog',
   imports: [FormsModule, Button, TranslatePipe],
   templateUrl: './custom-data-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class: 'flex w-sm max-w-full flex-col gap-3 p-3 pt-0 sm:gap-6 sm:pt-0',
   },

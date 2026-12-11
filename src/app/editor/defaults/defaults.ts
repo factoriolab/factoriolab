@@ -4,13 +4,7 @@ import {
   DragDropModule,
   moveItemInArray,
 } from '@angular/cdk/drag-drop';
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  computed,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, computed, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   FaIconComponent,
@@ -72,7 +66,6 @@ const RADIO_ICON_MAP = new Map<boolean | null | undefined, IconDefinition>([
     EditorRankSelect,
   ],
   templateUrl: './defaults.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'self-start flex flex-col gap-4' },
 })
 export class Defaults extends EditorTab {

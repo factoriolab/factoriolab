@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { faXmark } from '@fortawesome/free-solid-svg-icons';
 
@@ -12,7 +12,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
   selector: 'lab-data',
   imports: [RouterLink, Breadcrumb, Icon, TranslatePipe],
   templateUrl: './data.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Data {
   protected readonly settingsStore = inject(SettingsStore);

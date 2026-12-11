@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  model,
-} from '@angular/core';
+import { Component, computed, inject, model } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
@@ -35,7 +29,6 @@ import { headerLinks } from './links';
     TranslatePipe,
   ],
   templateUrl: './header.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'top-0 z-4 flex min-h-19 flex-wrap items-center justify-between border-b border-gray-600 px-1 backdrop-blur-md sm:px-3 md:min-h-16 lg:px-6 xl:flex-nowrap',

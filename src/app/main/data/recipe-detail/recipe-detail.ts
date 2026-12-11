@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed } from '@angular/core';
+import { Component, computed } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { faArrowRotateLeft } from '@fortawesome/free-solid-svg-icons';
@@ -31,7 +31,6 @@ import { JoinPipe } from './join-pipe';
     JoinPipe,
   ],
   templateUrl: './recipe-detail.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class RecipeDetail extends DetailBase<Recipe> {
   protected readonly faArrowRotateLeft = faArrowRotateLeft;

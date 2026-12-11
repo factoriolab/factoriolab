@@ -1,7 +1,6 @@
 import { CdkOverlayOrigin, OverlayModule } from '@angular/cdk/overlay';
 import {
   afterNextRender,
-  ChangeDetectionStrategy,
   Component,
   computed,
   ElementRef,
@@ -80,7 +79,6 @@ const host = cva(
     TranslatePipe,
   ],
   templateUrl: './select.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     role: 'combobox',
     '[class]': 'hostClass()',

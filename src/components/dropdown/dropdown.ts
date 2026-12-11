@@ -1,7 +1,6 @@
 import { CdkOverlayOrigin, OverlayModule } from '@angular/cdk/overlay';
 import { NgTemplateOutlet } from '@angular/common';
 import {
-  ChangeDetectionStrategy,
   Component,
   computed,
   contentChild,
@@ -37,7 +36,6 @@ const host = cva(
   selector: 'lab-dropdown',
   imports: [NgTemplateOutlet, OverlayModule, FaIconComponent, Button],
   templateUrl: './dropdown.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     role: 'button',
     '[class]': 'hostClass()',

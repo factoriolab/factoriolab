@@ -1,7 +1,6 @@
 import { Dialog } from '@angular/cdk/dialog';
 import { AsyncPipe } from '@angular/common';
 import {
-  ChangeDetectionStrategy,
   Component,
   computed,
   effect,
@@ -93,7 +92,6 @@ import { TotalCell } from './total-cell/total-cell';
     IsPowerPipe,
   ],
   templateUrl: './steps.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex flex-col gap-1 sm:gap-2' },
 })
 export class Steps {

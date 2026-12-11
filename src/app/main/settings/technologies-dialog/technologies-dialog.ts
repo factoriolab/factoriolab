@@ -1,6 +1,5 @@
 import { Dialog, DialogRef } from '@angular/cdk/dialog';
 import {
-  ChangeDetectionStrategy,
   Component,
   computed,
   inject,
@@ -40,7 +39,6 @@ import { TechnologiesSet } from './technologies-set';
     Tooltip,
   ],
   templateUrl: './technologies-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex max-w-full flex-col gap-3 overflow-hidden p-3 pt-px sm:gap-6 sm:p-6 sm:pt-px md:w-[80dvw] xl:w-[60dvw] 2xl:w-[50dvw]',

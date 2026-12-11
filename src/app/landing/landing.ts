@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
@@ -40,7 +40,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
     TranslatePipe,
   ],
   templateUrl: './landing.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex h-dvh flex-col items-center justify-center gap-2' },
 })
 export class Landing {

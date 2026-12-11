@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-  model,
-} from '@angular/core';
+import { Component, inject, input, model } from '@angular/core';
 import { FormsModule, NG_VALUE_ACCESSOR } from '@angular/forms';
 
 import { Checkbox } from '~/components/checkbox/checkbox';
@@ -17,7 +11,6 @@ let nextUniqueId = 0;
   selector: 'lab-background-lightness',
   imports: [FormsModule, Checkbox],
   templateUrl: './background-lightness.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
     {
       provide: NG_VALUE_ACCESSOR,

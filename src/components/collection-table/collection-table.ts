@@ -1,11 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-  model,
-} from '@angular/core';
+import { Component, computed, inject, input, model } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
@@ -48,7 +41,6 @@ const recordKey: Partial<Record<IconType, RecordKey>> = {
     TranslatePipe,
   ],
   templateUrl: './collection-table.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CollectionTable {
   protected readonly settingsStore = inject(SettingsStore);

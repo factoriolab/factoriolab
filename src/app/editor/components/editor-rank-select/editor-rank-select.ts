@@ -1,5 +1,4 @@
 import {
-  ChangeDetectionStrategy,
   Component,
   inject,
   input,
@@ -20,7 +19,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
   selector: 'lab-editor-rank-select',
   imports: [FormsModule, Icon, OptionPipe, RankSelect, TranslatePipe],
   templateUrl: './editor-rank-select.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex items-center' },
   providers: [
     {

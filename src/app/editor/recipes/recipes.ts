@@ -5,13 +5,7 @@ import {
   moveItemInArray,
 } from '@angular/cdk/drag-drop';
 import { CdkMenuModule } from '@angular/cdk/menu';
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  computed,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, computed, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
@@ -46,7 +40,6 @@ import { RecipeDialog, RecipeDialogData } from './recipe-dialog/recipe-dialog';
     TranslatePipe,
   ],
   templateUrl: './recipes.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'grow' },
 })
 export class Recipes extends EditorTab {

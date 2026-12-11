@@ -1,10 +1,5 @@
 import { KeyValuePipe } from '@angular/common';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  input,
-} from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import { faPlus } from '@fortawesome/free-solid-svg-icons';
 import { cva } from 'class-variance-authority';
@@ -32,7 +27,6 @@ const host = cva(
   exportAs: 'labQuantitiesButton',
   imports: [KeyValuePipe, FaIconComponent, Icon],
   templateUrl: './quantities-button.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   hostDirectives: [Ripple],
   host: {
     '[class]': 'hostClass()',

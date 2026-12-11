@@ -1,12 +1,5 @@
 import { CdkOverlayOrigin, OverlayModule } from '@angular/cdk/overlay';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  input,
-  linkedSignal,
-  model,
-} from '@angular/core';
+import { Component, computed, input, linkedSignal, model } from '@angular/core';
 import { NG_VALUE_ACCESSOR } from '@angular/forms';
 
 import { Machine } from '~/data/schema/machine';
@@ -26,7 +19,6 @@ let nextUniqueId = 0;
   selector: 'lab-modules-select',
   imports: [OverlayModule, Dropdown, Icon, Modules, Tooltip],
   templateUrl: './modules-select.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex' },
   hostDirectives: [CdkOverlayOrigin],
   providers: [

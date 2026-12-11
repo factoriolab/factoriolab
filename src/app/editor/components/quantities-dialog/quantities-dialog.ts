@@ -1,6 +1,6 @@
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog';
 import { KeyValuePipe } from '@angular/common';
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   faFloppyDisk,
@@ -26,7 +26,6 @@ export interface QuantitiesDialogData extends DialogData {
   selector: 'lab-quantities-dialog',
   imports: [FormsModule, KeyValuePipe, Button, Select, TranslatePipe],
   templateUrl: './quantities-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class: 'flex flex-col gap-3 p-3 pt-0 sm:gap-6 sm:p-6 sm:pt-0 lg:max-w-3xl',
   },

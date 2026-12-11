@@ -1,5 +1,4 @@
 import {
-  ChangeDetectionStrategy,
   Component,
   inject,
   input,
@@ -21,7 +20,6 @@ import { SetJoinPipe } from '~/utils/set';
   selector: 'lab-editor-multiselect',
   imports: [FormsModule, Icon, OptionPipe, Select, TranslatePipe, SetJoinPipe],
   templateUrl: './editor-multiselect.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex items-center' },
   providers: [
     {

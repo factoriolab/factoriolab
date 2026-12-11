@@ -1,5 +1,4 @@
 import {
-  ChangeDetectionStrategy,
   Component,
   computed,
   input,
@@ -49,7 +48,6 @@ interface ChangeEvent {
   selector: 'lab-input-number',
   imports: [FormsModule, Button, TranslatePipe, ValidateRational],
   templateUrl: './input-number.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
     {
       provide: NG_VALUE_ACCESSOR,

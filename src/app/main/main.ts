@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import {
   faDatabase,
@@ -29,7 +29,6 @@ import { Settings } from './settings/settings';
     TranslatePipe,
   ],
   templateUrl: './main.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'block h-full' },
 })
 export class Main {
