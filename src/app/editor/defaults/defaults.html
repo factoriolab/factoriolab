@@ -16,7 +16,7 @@
   <lab-form-field label="settings.modifierRank">
     <lab-editor-rank-select
       [options]="moduleOptions()"
-      emptyMessage="settings.modifierRankEmpty"
+      placeholder="settings.modifierRankEmpty"
       [(value)]="defaults.moduleRank"
     />
   </lab-form-field>
@@ -24,7 +24,7 @@
   <lab-form-field label="settings.fuelRank">
     <lab-editor-rank-select
       [options]="fuelOptions()"
-      emptyMessage="settings.fuelRankEmpty"
+      placeholder="settings.fuelRankEmpty"
       [(value)]="defaults.fuelRank"
     />
   </lab-form-field>
@@ -49,7 +49,7 @@
     <lab-editor-rank-select
       placeholder="settings.wagonRankEmpty"
       [options]="wagonOptions()"
-      [(ngModel)]="defaults.wagonRank"
+      [(value)]="defaults.wagonRank"
     />
   </lab-form-field>
 
@@ -135,7 +135,7 @@
       <lab-editor-rank-select
         placeholder="settings.beltRankEmpty"
         [options]="beltOptions()"
-        [(ngModel)]="hardCodedPresets.minBeltRank"
+        [(value)]="hardCodedPresets.minBeltRank"
       />
     </lab-form-field>
 
@@ -143,7 +143,7 @@
       <lab-editor-rank-select
         placeholder="settings.beltRankEmpty"
         [options]="beltOptions()"
-        [(ngModel)]="hardCodedPresets.maxBeltRank"
+        [(value)]="hardCodedPresets.maxBeltRank"
       />
     </lab-form-field>
 
@@ -174,7 +174,7 @@
       <lab-editor-rank-select
         placeholder="settings.beltRankEmpty"
         [options]="beltOptions()"
-        [(ngModel)]="customPresets.beltRank"
+        [(value)]="customPresets.beltRank"
       />
     </lab-form-field>
 

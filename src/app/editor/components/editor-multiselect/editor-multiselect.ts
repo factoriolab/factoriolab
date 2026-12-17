@@ -7,7 +7,7 @@ import {
   model,
   viewChild,
 } from '@angular/core';
-import { FormsModule, NG_VALUE_ACCESSOR } from '@angular/forms';
+import { FormsModule } from '@angular/forms';
 
 import { Control } from '~/components/control';
 import { Icon } from '~/components/icon/icon';
@@ -24,11 +24,6 @@ import { SetJoinPipe } from '~/utils/set';
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex items-center' },
   providers: [
-    {
-      provide: NG_VALUE_ACCESSOR,
-      multi: true,
-      useFactory: (): Control => inject(EditorMultiselect).select(),
-    },
     {
       provide: Control,
       useFactory: (): Control => inject(EditorMultiselect).select(),
