@@ -124,7 +124,7 @@ export class RankSelect extends Control<string[]> {
 
   private readonly uniqueId = (nextUniqueId++).toString();
 
-  readonly controlId = input(`lab-select-${this.uniqueId}`);
+  readonly controlId = input(`lab-rank-select-${this.uniqueId}`);
   readonly value = model<string[]>();
   readonly disabled = model(false);
   readonly labelledBy = input<string>();

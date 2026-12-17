@@ -7,7 +7,7 @@ import {
   model,
   viewChild,
 } from '@angular/core';
-import { FormsModule, NG_VALUE_ACCESSOR } from '@angular/forms';
+import { FormsModule } from '@angular/forms';
 
 import { Control } from '~/components/control';
 import { Icon } from '~/components/icon/icon';
@@ -24,12 +24,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
   host: { class: 'flex items-center' },
   providers: [
     {
-      provide: NG_VALUE_ACCESSOR,
-      multi: true,
-      useFactory: (): Control<string[]> =>
-        inject(EditorRankSelect).rankSelect(),
-    },
-    {
       provide: Control,
       useFactory: (): Control<string[]> =>
         inject(EditorRankSelect).rankSelect(),
@@ -40,7 +34,7 @@ export class EditorRankSelect {
   readonly labelledBy = input<string>();
   readonly options = input.required<Option[]>();
   readonly value = model<string[]>();
-  readonly emptyMessage = input<string>();
+  readonly placeholder = input<string>();
 
   readonly rankSelect = viewChild.required(RankSelect);
   protected readonly editValue = linkedSignal(() => this.value() ?? []);
