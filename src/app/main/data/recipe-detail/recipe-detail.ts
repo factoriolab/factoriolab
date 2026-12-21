@@ -8,6 +8,7 @@ import { Checkbox } from '~/components/checkbox/checkbox';
 import { Icon } from '~/components/icon/icon';
 import { InputNumber } from '~/components/input-number/input-number';
 import { Recipe } from '~/data/schema/recipe';
+import { RoundPipe } from '~/rational/round-pipe';
 import { UsagePipe } from '~/rational/usage-pipe';
 import { TranslatePipe } from '~/translate/translate-pipe';
 import { updateSetIds } from '~/utils/set';
@@ -29,6 +30,7 @@ import { JoinPipe } from './join-pipe';
     UsagePipe,
     Detail,
     JoinPipe,
+    RoundPipe,
   ],
   templateUrl: './recipe-detail.html',
 })
