@@ -87,16 +87,26 @@
           </td>
         }
       </tr>
+    } @empty {
+      <tr>
+        <td colspan="100">
+          <div class="flex justify-start italic">
+            {{ 'data.noEntriesFound' | translate }}
+          </div>
+        </td>
+      </tr>
     }
   </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="2">
-        <lab-paginator
-          [(state)]="state"
-          [total]="entries().length"
-        ></lab-paginator>
-      </td>
-    </tr>
-  </tfoot>
+  @if (entries().length > 10) {
+    <tfoot>
+      <tr>
+        <td colspan="2">
+          <lab-paginator
+            [(state)]="state"
+            [total]="entries().length"
+          ></lab-paginator>
+        </td>
+      </tr>
+    </tfoot>
+  }
 </table>
