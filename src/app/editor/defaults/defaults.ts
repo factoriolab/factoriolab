@@ -215,10 +215,11 @@ export class Defaults extends EditorTab {
       wagonOptions: this.wagonOptions(),
     };
     this.dialog
-      .open<PresetJson | undefined, PresetDialogData, PresetDialog>(
-        PresetDialog,
-        { data },
-      )
+      .open<
+        PresetJson | undefined,
+        PresetDialogData,
+        PresetDialog
+      >(PresetDialog, { data })
       .closed.subscribe((result) => {
         if (result) {
           if (index == null) this.model = result;

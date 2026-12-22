@@ -116,6 +116,7 @@
     "modules": "モジュール",
     "name": "名前",
     "neighborBonus": "Neighbor bonus",
+    "noEntriesFound": "No entries found",
     "notFound": "見つかりません",
     "numberStacks": "{{ value }} stacks",
     "overclock": "Overclock",
@@ -156,6 +157,7 @@
     "unlockRecipe": "Unlock recipe",
     "unlockedBy": "開放する研究",
     "unlockedRecipes": "開放されるレシピ",
+    "usageFactor": "Usage factor",
     "value": "Value",
     "wagon": "Wagon",
     "wagons": "Wagons"

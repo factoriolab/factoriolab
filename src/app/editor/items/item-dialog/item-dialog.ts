@@ -69,10 +69,11 @@ export class ItemDialog {
 
   editBeacon(item: ItemJson): void {
     this.dialog
-      .open<BeaconJson | null | undefined, BeaconJson, BeaconDialog>(
-        BeaconDialog,
-        { data: coalesce(item.beacon, { effectivity: 1, modules: 1 }) },
-      )
+      .open<
+        BeaconJson | null | undefined,
+        BeaconJson,
+        BeaconDialog
+      >(BeaconDialog, { data: coalesce(item.beacon, { effectivity: 1, modules: 1 }) })
       .closed.subscribe((beacon) => {
         if (beacon === null) delete item.beacon;
         else if (beacon) item.beacon = beacon;
@@ -215,10 +216,11 @@ export class ItemDialog {
 
   editInserter(item: ItemJson): void {
     this.dialog
-      .open<InserterJson | null | undefined, InserterJson, InserterDialog>(
-        InserterDialog,
-        { data: coalesce(item.inserter, { speed: 1 }) },
-      )
+      .open<
+        InserterJson | null | undefined,
+        InserterJson,
+        InserterDialog
+      >(InserterDialog, { data: coalesce(item.inserter, { speed: 1 }) })
       .closed.subscribe((inserter) => {
         if (inserter === null) delete item.inserter;
         else if (inserter) item.inserter = inserter;

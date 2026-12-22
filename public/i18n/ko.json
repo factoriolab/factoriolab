@@ -116,6 +116,7 @@
     "modules": "모듈",
     "name": "이름",
     "neighborBonus": "Neighbor bonus",
+    "noEntriesFound": "No entries found",
     "notFound": "찾을 수 없음",
     "numberStacks": "{{ value }} 묶음",
     "overclock": "오버클럭",
@@ -156,6 +157,7 @@
     "unlockRecipe": "제작법 잠금 해제",
     "unlockedBy": "잠금 해제 조건",
     "unlockedRecipes": "잠금 해제된 제작법",
+    "usageFactor": "Usage factor",
     "value": "값",
     "wagon": "화물차",
     "wagons": "화물차"

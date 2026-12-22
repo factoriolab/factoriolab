@@ -116,6 +116,7 @@
     "modules": "Módulos",
     "name": "Nome",
     "neighborBonus": "Neighbor bonus",
+    "noEntriesFound": "No entries found",
     "notFound": "Não encontrado",
     "numberStacks": "{{ value }} stacks",
     "overclock": "Overclock",
@@ -156,6 +157,7 @@
     "unlockRecipe": "Unlock recipe",
     "unlockedBy": "Desbloqueado por",
     "unlockedRecipes": "Receitas desbloqueadas",
+    "usageFactor": "Usage factor",
     "value": "Value",
     "wagon": "Wagon",
     "wagons": "Wagons"
