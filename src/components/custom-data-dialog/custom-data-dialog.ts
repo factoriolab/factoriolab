@@ -70,12 +70,15 @@ export class CustomDataDialog implements DialogData {
     if (this.iconsFile) {
       this.settingsStore.customIcons.set(this.iconsFile);
 
-      const iconPath = this.settingsStore.iconPath();
-      let data = this.settingsStore.customData.value();
-      if (data && iconPath) {
-        data = JSON.parse(JSON.stringify(data)) as ModData;
-        await this.updateColors(data, iconPath);
-        this.settingsStore.customData.set(data);
+      // If data file is also included, it will set its colors on load
+      if (!this.dataFile) {
+        const iconPath = this.settingsStore.iconPath();
+        let data = this.settingsStore.customData.value();
+        if (data && iconPath) {
+          data = JSON.parse(JSON.stringify(data)) as ModData;
+          await this.updateColors(data, iconPath);
+          this.settingsStore.customData.set(data);
+        }
       }
     }
 
