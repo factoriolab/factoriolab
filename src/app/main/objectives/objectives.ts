@@ -127,7 +127,16 @@ export class Objectives {
         ? this.picker.pickRecipe(objective.targetId)
         : this.picker.pickItem(objective.targetId);
     targetId.subscribe((targetId) => {
-      this.objectivesStore.updateRecord(objective.id, { targetId });
+      this.objectivesStore.updateRecord(objective.id, {
+        targetId,
+        machineId: undefined,
+        fuelId: undefined,
+        modules: undefined,
+        beacons: undefined,
+        overclock: undefined,
+        cost: undefined,
+        productivity: undefined,
+      });
     });
   }
 }
