@@ -1,6 +1,5 @@
 import { Dialog } from '@angular/cdk/dialog';
 import {
-  ChangeDetectionStrategy,
   Component,
   ElementRef,
   inject,
@@ -62,7 +61,6 @@ interface ElkGraph extends ElkNode {
   selector: 'lab-flow',
   imports: [Button, Steps],
   templateUrl: './flow.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex flex-col gap-1 pb-3 sm:gap-2 lg:pb-6' },
 })
 export class Flow {
@@ -350,12 +348,13 @@ export class Flow {
       return;
 
     const boxes = result.children;
-    const edges = flow.links.map((l): BoxEdge =>
-      spread<BoxEdge>(l as unknown as BoxEdge, {
-        id: `${l.source}|${l.target}`,
-        sourceNode: boxes.find((b) => b.id === l.source),
-        targetNode: boxes.find((b) => b.id === l.target),
-      }),
+    const edges = flow.links.map(
+      (l): BoxEdge =>
+        spread<BoxEdge>(l as unknown as BoxEdge, {
+          id: `${l.source}|${l.target}`,
+          sourceNode: boxes.find((b) => b.id === l.source),
+          targetNode: boxes.find((b) => b.id === l.target),
+        }),
     );
 
     const svg = select(this.svgElement().nativeElement)

@@ -1,5 +1,5 @@
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog';
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   faFloppyDisk,
@@ -22,7 +22,6 @@ export interface RecipeProductivityDialogData {
   selector: 'lab-recipe-productivity-dialog',
   imports: [FormsModule, Button, TranslatePipe, Select],
   templateUrl: './recipe-productivity-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class: 'flex flex-col gap-3 p-3 pt-0 sm:gap-6 sm:p-6 sm:pt-0 lg:max-w-3xl',
   },

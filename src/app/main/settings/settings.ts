@@ -8,7 +8,6 @@ import {
 } from '@angular/cdk/drag-drop';
 import {
   afterNextRender,
-  ChangeDetectionStrategy,
   Component,
   computed,
   inject,
@@ -107,7 +106,6 @@ const host = cva(
     TranslatePipe,
   ],
   templateUrl: './settings.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { '[class]': 'hostClass()' },
 })
 export class Settings {

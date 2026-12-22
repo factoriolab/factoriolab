@@ -1,10 +1,5 @@
 import { KeyValuePipe } from '@angular/common';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-} from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
@@ -46,7 +41,6 @@ import { DetailBase } from '../detail-base';
     SetJoinPipe,
   ],
   templateUrl: './item-detail.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ItemDetail extends DetailBase<Item> {
   protected readonly itemsStore = inject(ItemsStore);

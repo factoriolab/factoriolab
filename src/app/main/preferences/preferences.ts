@@ -1,7 +1,6 @@
 import { Dialog } from '@angular/cdk/dialog';
 import { CdkMenuModule } from '@angular/cdk/menu';
 import {
-  ChangeDetectionStrategy,
   Component,
   computed,
   inject,
@@ -82,7 +81,6 @@ const host = cva(
     BackgroundLightness,
   ],
   templateUrl: './preferences.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { '[class]': 'hostClass()' },
 })
 export class Preferences {

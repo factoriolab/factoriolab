@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { faEyeSlash } from '@fortawesome/free-solid-svg-icons';
 
 import { Tooltip } from '~/components/tooltip/tooltip';
@@ -18,7 +12,6 @@ import { Button } from '../../button/button';
   selector: 'lab-exclude-button',
   imports: [Button, Tooltip, TranslatePipe],
   templateUrl: './exclude-button.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'inline-flex' },
 })
 export class ExcludeButton {

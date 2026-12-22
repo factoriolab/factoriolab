@@ -1,11 +1,6 @@
 import { DialogRef } from '@angular/cdk/dialog';
 import { HttpClient } from '@angular/common/http';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { faCheck, faXmark } from '@fortawesome/free-solid-svg-icons';
 import { switchMap } from 'rxjs';
 
@@ -24,7 +19,6 @@ import { splitIcons } from '../../image.utils';
   selector: 'lab-download-dialog',
   imports: [Button, Select, TranslatePipe],
   templateUrl: './download-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class: 'flex flex-col gap-3 p-3 pt-0 sm:gap-6 sm:p-6 sm:pt-0 lg:max-w-3xl',
   },
@@ -38,10 +32,12 @@ export class DownloadDialog implements DialogData {
   protected readonly faXmark = faXmark;
   protected readonly loading = signal(false);
   protected readonly modId = signal(DEFAULT_MOD);
-  protected readonly options = datasets.mods.map((m): Option => ({
-    label: m.name,
-    value: m.id,
-  }));
+  protected readonly options = datasets.mods.map(
+    (m): Option => ({
+      label: m.name,
+      value: m.id,
+    }),
+  );
 
   save(): void {
     this.loading.set(true);

@@ -116,6 +116,7 @@
     "modules": "Модули",
     "name": "Имя",
     "neighborBonus": "Neighbor bonus",
+    "noEntriesFound": "No entries found",
     "notFound": "Не найден",
     "numberStacks": "{{ value }} stacks",
     "overclock": "Разгон",
@@ -156,6 +157,7 @@
     "unlockRecipe": "Unlock recipe",
     "unlockedBy": "Разблокировано пользователем",
     "unlockedRecipes": "Разблокированные рецепты",
+    "usageFactor": "Usage factor",
     "value": "Value",
     "wagon": "Wagon",
     "wagons": "Wagons"

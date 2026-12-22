@@ -1,7 +1,6 @@
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog';
 import {
   AfterViewInit,
-  ChangeDetectionStrategy,
   Component,
   computed,
   effect,
@@ -49,7 +48,6 @@ import { PickerData } from './picker-data';
     Tooltip,
   ],
   templateUrl: './picker-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex h-[90dvh] max-h-[50rem] w-dvw max-w-5xl flex-col gap-2 p-3 pt-0 sm:h-[80dvh] md:w-3xl xl:w-[80dvw] 2xl:w-[70dvw]',
@@ -171,10 +169,12 @@ export class PickerDialog implements AfterViewInit {
   });
 
   protected readonly categoryTabs = computed(() =>
-    Object.keys(this.categoryRows()).map((k): TabData => ({
-      label: this.data().categoryRecord[k].name,
-      value: k,
-    })),
+    Object.keys(this.categoryRows()).map(
+      (k): TabData => ({
+        label: this.data().categoryRecord[k].name,
+        value: k,
+      }),
+    ),
   );
 
   protected readonly selectedQuality = linkedSignal<Dataset, string>({

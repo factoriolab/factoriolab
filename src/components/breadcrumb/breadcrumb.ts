@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import { faChevronRight } from '@fortawesome/free-solid-svg-icons';
@@ -18,7 +12,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
   selector: 'lab-breadcrumb',
   imports: [RouterLink, FaIconComponent, TranslatePipe],
   templateUrl: './breadcrumb.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex items-center gap-1 border-b border-gray-700 py-2' },
 })
 export class Breadcrumb {

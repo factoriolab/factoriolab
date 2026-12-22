@@ -1,11 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-  model,
-} from '@angular/core';
+import { Component, computed, inject, input, model } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { faXmark } from '@fortawesome/free-solid-svg-icons';
 
@@ -37,7 +30,6 @@ import { Tooltip } from '../tooltip/tooltip';
     TranslatePipe,
   ],
   templateUrl: './modules.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'inline-flex flex-col' },
 })
 export class Modules {

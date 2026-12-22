@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-  model,
-} from '@angular/core';
+import { Component, inject, input, model } from '@angular/core';
 import { FormsModule, NG_VALUE_ACCESSOR } from '@angular/forms';
 
 import { Control } from '~/components/control';
@@ -16,7 +10,6 @@ let nextUniqueId = 0;
   selector: 'lab-hue',
   imports: [FormsModule],
   templateUrl: './hue.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
     {
       provide: NG_VALUE_ACCESSOR,

@@ -1,10 +1,5 @@
 import { DialogRef } from '@angular/cdk/dialog';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  linkedSignal,
-} from '@angular/core';
+import { Component, inject, linkedSignal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { faCheck, faXmark } from '@fortawesome/free-solid-svg-icons';
 
@@ -21,7 +16,6 @@ import { coalesce } from '~/utils/nullish';
   selector: 'lab-recipe-productivity-dialog',
   imports: [FormsModule, Button, Icon, InputNumber, TranslatePipe],
   templateUrl: './recipe-productivity-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex w-xl max-w-full flex-col gap-3 overflow-hidden p-3 pt-px sm:gap-6 sm:p-6 sm:pt-px',

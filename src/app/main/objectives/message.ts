@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import { faPlus } from '@fortawesome/free-solid-svg-icons';
 import { cva } from 'class-variance-authority';
@@ -35,7 +29,6 @@ const host = cva(
   selector: 'lab-message',
   imports: [FaIconComponent, Icon, TranslatePipe, Button],
   templateUrl: './message.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { '[class]': 'hostClass()' },
 })
 export class Message {

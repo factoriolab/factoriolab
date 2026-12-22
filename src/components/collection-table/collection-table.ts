@@ -1,11 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-  model,
-} from '@angular/core';
+import { Component, computed, inject, input, model } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
@@ -27,7 +20,10 @@ import { CollectionItem } from './collection-item';
 import { CollectionKey } from './collection-key';
 
 type RecordKey =
-  'categoryRecord' | 'itemRecord' | 'recipeRecord' | 'locationRecord';
+  | 'categoryRecord'
+  | 'itemRecord'
+  | 'recipeRecord'
+  | 'locationRecord';
 
 const recordKey: Partial<Record<IconType, RecordKey>> = {
   category: 'categoryRecord',
@@ -48,7 +44,6 @@ const recordKey: Partial<Record<IconType, RecordKey>> = {
     TranslatePipe,
   ],
   templateUrl: './collection-table.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CollectionTable {
   protected readonly settingsStore = inject(SettingsStore);
@@ -88,11 +83,13 @@ export class CollectionTable {
     const record = data[key];
     let result = this.ids()
       .map((i) => record[i])
-      .map((r): CollectionItem => ({
-        id: r.id,
-        name: r.name,
-        category: data.categoryRecord[coalesce((r as Item).category, '')],
-      }));
+      .map(
+        (r): CollectionItem => ({
+          id: r.id,
+          name: r.name,
+          category: data.categoryRecord[coalesce((r as Item).category, '')],
+        }),
+      );
 
     const state = this.state();
     const filter = state.filter?.toLowerCase();

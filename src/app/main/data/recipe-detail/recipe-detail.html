@@ -38,7 +38,7 @@
                   [text]="data().itemRecord[i].name"
                   [icon]="i"
                   iconType="item"
-                  [iconText]="obj.in[i]?.toString()"
+                  [iconText]="obj.in[i] | round"
                 >
                 </a>
               }
@@ -60,7 +60,7 @@
                   [text]="data().itemRecord[i].name"
                   [icon]="i"
                   iconType="item"
-                  [iconText]="obj.catalyst?.[i]?.toString()"
+                  [iconText]="obj.catalyst?.[i] | round"
                 >
                 </a>
               }
@@ -82,7 +82,7 @@
                   [text]="data().itemRecord[i].name"
                   [icon]="i"
                   iconType="item"
-                  [iconText]="obj.out[i]?.toString()"
+                  [iconText]="obj.out[i] | round"
                 >
                 </a>
               }
@@ -196,10 +196,16 @@
           <td>{{ obj.usage | usage }}</td>
         </tr>
       }
-      @if (obj.flags) {
+      @if (obj.flags.size) {
         <tr>
           <th>{{ 'data.flags' | translate }}</th>
           <td>{{ obj.flags | join }}</td>
+        </tr>
+      }
+      @if (obj.usageFactor) {
+        <tr>
+          <th>{{ 'data.usageFactor' | translate }}</th>
+          <td>{{ obj.usageFactor.toString() }}</td>
         </tr>
       }
       @if (recipeSettings(); as recipeSettings) {

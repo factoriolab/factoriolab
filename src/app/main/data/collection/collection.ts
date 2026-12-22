@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 
 import { Breadcrumb } from '~/components/breadcrumb/breadcrumb';
 import { CollectionKey } from '~/components/collection-table/collection-key';
@@ -18,7 +12,6 @@ import { TableStore } from '~/state/table/table-store';
   selector: 'lab-collection',
   imports: [Breadcrumb, CollectionTable],
   templateUrl: './collection.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Collection {
   private readonly settingsStore = inject(SettingsStore);

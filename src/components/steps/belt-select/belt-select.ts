@@ -1,11 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-  linkedSignal,
-  model,
-} from '@angular/core';
+import { Component, inject, input, linkedSignal, model } from '@angular/core';
 import { FormsModule, NG_VALUE_ACCESSOR } from '@angular/forms';
 
 import { Control } from '~/components/control';
@@ -25,7 +18,6 @@ let nextUniqueId = 0;
   selector: 'lab-belt-select',
   imports: [FormsModule, Dropdown, Icon, InputNumber, Select, Tooltip],
   templateUrl: './belt-select.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex' },
   providers: [
     {

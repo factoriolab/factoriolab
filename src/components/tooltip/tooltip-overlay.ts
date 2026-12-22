@@ -1,12 +1,5 @@
 import { KeyValuePipe, NgTemplateOutlet } from '@angular/common';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  DestroyRef,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, computed, DestroyRef, inject, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { cva } from 'class-variance-authority';
 
@@ -104,7 +97,6 @@ const nub = cva(
   ],
   templateUrl: './tooltip-overlay.html',
   styleUrl: './tooltip-overlay.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     '[class]': 'hostClass()',
   },

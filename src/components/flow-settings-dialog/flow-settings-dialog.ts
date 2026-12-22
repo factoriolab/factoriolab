@@ -1,11 +1,5 @@
 import { DialogRef } from '@angular/cdk/dialog';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  linkedSignal,
-} from '@angular/core';
+import { Component, computed, inject, linkedSignal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   faCheck,
@@ -35,7 +29,6 @@ import { Tooltip } from '../tooltip/tooltip';
   selector: 'lab-flow-settings-dialog',
   imports: [FormsModule, Button, Checkbox, FormField, Select, Tooltip],
   templateUrl: './flow-settings-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex w-sm max-w-full flex-col gap-3 overflow-hidden p-3 pt-0 sm:gap-6 sm:p-6 sm:pt-0',

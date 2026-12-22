@@ -1,11 +1,5 @@
 import { KeyValuePipe } from '@angular/common';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-  input,
-} from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
   faArrowRightLong,
@@ -23,7 +17,6 @@ import { Icon } from '../icon/icon';
   selector: 'lab-recipe-process',
   imports: [FaIconComponent, KeyValuePipe, Icon, RoundPipe, TranslatePipe],
   templateUrl: './recipe-process.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class: 'inline-flex flex-col',
   },

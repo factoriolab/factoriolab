@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 import { Breadcrumb } from '~/components/breadcrumb/breadcrumb';
 import { Icon } from '~/components/icon/icon';
@@ -14,7 +14,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
   imports: [Breadcrumb, Icon, TranslatePipe],
   templateUrl: './detail.html',
   styleUrl: './detail.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Detail {
   readonly crumbs = input.required<LinkOption[]>();

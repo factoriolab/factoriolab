@@ -4,12 +4,7 @@ import {
   moveItemInArray,
 } from '@angular/cdk/drag-drop';
 import { CdkMenuModule } from '@angular/cdk/menu';
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
@@ -41,7 +36,6 @@ import { emptyBase } from '../object-utils';
     TranslatePipe,
   ],
   templateUrl: './categories.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Categories extends EditorTab {
   private readonly cd = inject(ChangeDetectorRef);

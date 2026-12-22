@@ -1,5 +1,5 @@
 import { KeyValue, KeyValuePipe } from '@angular/common';
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 import { Icon } from '~/components/icon/icon';
 import { Tooltip } from '~/components/tooltip/tooltip';
@@ -10,7 +10,6 @@ import { TotalValue } from '~/state/objectives/total-value';
   exportAs: 'labTotalCell',
   imports: [Icon, KeyValuePipe, Tooltip],
   templateUrl: './total-cell.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TotalCell {
   readonly value = input.required<Record<string, TotalValue>>();

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed } from '@angular/core';
+import { Component, computed } from '@angular/core';
 
 import { Category } from '~/data/schema/category';
 
@@ -9,7 +9,6 @@ import { DetailBase } from '../detail-base';
   selector: 'lab-location-detail',
   imports: [Detail],
   templateUrl: './location-detail.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LocationDetail extends DetailBase<Category> {
   protected readonly obj = computed(

@@ -1,10 +1,5 @@
 import { DialogRef } from '@angular/cdk/dialog';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  signal,
-} from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   faCheck,
@@ -23,7 +18,6 @@ import { WindowClient } from '~/utils/window-client';
   selector: 'lab-technologies-import-dialog',
   imports: [FormsModule, Button, TranslatePipe],
   templateUrl: './technologies-import-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex max-w-full flex-col gap-3 overflow-hidden p-3 pt-px sm:gap-6 sm:p-6 sm:pt-px',

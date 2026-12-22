@@ -1,12 +1,6 @@
 import { CdkDialogContainer, DialogRef } from '@angular/cdk/dialog';
 import { CdkPortalOutlet } from '@angular/cdk/portal';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  ElementRef,
-  inject,
-  OnInit,
-} from '@angular/core';
+import { Component, ElementRef, inject, OnInit } from '@angular/core';
 import { faXmark } from '@fortawesome/free-solid-svg-icons';
 
 import { TranslateParams } from '~/translate/translate';
@@ -23,7 +17,6 @@ export interface DialogData {
   selector: 'lab-dialog',
   imports: [CdkPortalOutlet, Button, TranslatePipe],
   templateUrl: './dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex max-w-dvw flex-col rounded-xs border border-gray-600 bg-ground-950 transition-all starting:scale-75 starting:opacity-0',

@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  contentChild,
-  input,
-} from '@angular/core';
+import { Component, contentChild, input } from '@angular/core';
 
 import { TranslatePipe } from '~/translate/translate-pipe';
 
@@ -15,7 +10,6 @@ let nextUniqueId = 0;
   selector: 'lab-form-field',
   imports: [TranslatePipe],
   templateUrl: './form-field.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { '[attr.id]': 'id()', class: 'inline-flex flex-col' },
 })
 export class FormField {

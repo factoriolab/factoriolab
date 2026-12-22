@@ -1,7 +1,6 @@
 import {
   afterNextRender,
   AfterViewInit,
-  ChangeDetectionStrategy,
   ChangeDetectorRef,
   Component,
   computed,
@@ -41,7 +40,6 @@ let nextUniqueId = 0;
     TranslatePipe,
   ],
   templateUrl: './tabs.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     role: 'tablist',
     class:

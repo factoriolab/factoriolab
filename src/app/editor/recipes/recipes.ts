@@ -5,13 +5,7 @@ import {
   moveItemInArray,
 } from '@angular/cdk/drag-drop';
 import { CdkMenuModule } from '@angular/cdk/menu';
-import {
-  ChangeDetectionStrategy,
-  ChangeDetectorRef,
-  Component,
-  computed,
-  inject,
-} from '@angular/core';
+import { ChangeDetectorRef, Component, computed, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import {
@@ -46,7 +40,6 @@ import { RecipeDialog, RecipeDialogData } from './recipe-dialog/recipe-dialog';
     TranslatePipe,
   ],
   templateUrl: './recipes.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'grow' },
 })
 export class Recipes extends EditorTab {
@@ -67,10 +60,11 @@ export class Recipes extends EditorTab {
   editRecipe(recipe: RecipeJson, index?: number): void {
     recipe = JSON.parse(JSON.stringify(recipe)) as RecipeJson;
     this.dialog
-      .open<RecipeJson | undefined, RecipeDialogData, RecipeDialog>(
-        RecipeDialog,
-        { data: { recipe, edit: this.edit() } },
-      )
+      .open<
+        RecipeJson | undefined,
+        RecipeDialogData,
+        RecipeDialog
+      >(RecipeDialog, { data: { recipe, edit: this.edit() } })
       .closed.subscribe((result) => {
         if (result) {
           if (index == null) this.model = result;

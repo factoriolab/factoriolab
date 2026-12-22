@@ -1,11 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-  linkedSignal,
-  model,
-} from '@angular/core';
+import { Component, inject, input, linkedSignal, model } from '@angular/core';
 import { FormsModule, NG_VALUE_ACCESSOR } from '@angular/forms';
 import { faPlus, faXmark } from '@fortawesome/free-solid-svg-icons';
 
@@ -42,7 +35,6 @@ let nextUniqueId = 0;
     TranslatePipe,
   ],
   templateUrl: './beacons-select.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
     {
       provide: NG_VALUE_ACCESSOR,

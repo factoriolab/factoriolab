@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed } from '@angular/core';
+import { Component, computed } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { faArrowRotateLeft } from '@fortawesome/free-solid-svg-icons';
@@ -8,6 +8,7 @@ import { Checkbox } from '~/components/checkbox/checkbox';
 import { Icon } from '~/components/icon/icon';
 import { InputNumber } from '~/components/input-number/input-number';
 import { Recipe } from '~/data/schema/recipe';
+import { RoundPipe } from '~/rational/round-pipe';
 import { UsagePipe } from '~/rational/usage-pipe';
 import { TranslatePipe } from '~/translate/translate-pipe';
 import { updateSetIds } from '~/utils/set';
@@ -29,9 +30,9 @@ import { JoinPipe } from './join-pipe';
     UsagePipe,
     Detail,
     JoinPipe,
+    RoundPipe,
   ],
   templateUrl: './recipe-detail.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class RecipeDetail extends DetailBase<Recipe> {
   protected readonly faArrowRotateLeft = faArrowRotateLeft;

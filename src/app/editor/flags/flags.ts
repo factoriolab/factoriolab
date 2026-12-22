@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 import { Checkbox } from '~/components/checkbox/checkbox';
 import { Flag } from '~/state/flags';
@@ -9,7 +9,6 @@ import { EditorTab } from '../editor-tab';
   selector: 'lab-flags',
   imports: [Checkbox],
   templateUrl: './flags.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex flex-col' },
 })
 export class Flags extends EditorTab {

@@ -5,12 +5,7 @@ import {
   CdkDropList,
   moveItemInArray,
 } from '@angular/cdk/drag-drop';
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  inject,
-} from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import {
   faBookOpen,
@@ -78,7 +73,6 @@ const host = cva(
     ItemUnitOptionsPipe,
   ],
   templateUrl: './objectives.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     '[class]': 'hostClass()',
   },
@@ -133,7 +127,16 @@ export class Objectives {
         ? this.picker.pickRecipe(objective.targetId)
         : this.picker.pickItem(objective.targetId);
     targetId.subscribe((targetId) => {
-      this.objectivesStore.updateRecord(objective.id, { targetId });
+      this.objectivesStore.updateRecord(objective.id, {
+        targetId,
+        machineId: undefined,
+        fuelId: undefined,
+        modules: undefined,
+        beacons: undefined,
+        overclock: undefined,
+        cost: undefined,
+        productivity: undefined,
+      });
     });
   }
 }

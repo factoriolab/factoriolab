@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  inject,
-  input,
-  output,
-} from '@angular/core';
+import { Component, inject, input, output } from '@angular/core';
 
 import { Button } from '~/components/button/button';
 import { Tooltip } from '~/components/tooltip/tooltip';
@@ -17,7 +11,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
   selector: 'lab-technologies-set',
   imports: [Button, TranslatePipe, Tooltip],
   templateUrl: './technologies-set.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: { class: 'flex flex-col gap-1' },
 })
 export class TechnologiesSet {

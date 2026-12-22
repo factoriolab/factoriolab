@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  input,
-  model,
-} from '@angular/core';
+import { Component, computed, input, model } from '@angular/core';
 import { FormsModule, NG_VALUE_ACCESSOR } from '@angular/forms';
 import {
   FaIconComponent,
@@ -51,7 +45,6 @@ const DEFAULT_ICON_MAP = new Map<boolean | null | undefined, IconDefinition>([
   selector: 'lab-checkbox',
   imports: [FormsModule, FaIconComponent, TranslatePipe],
   templateUrl: './checkbox.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
     {
       provide: NG_VALUE_ACCESSOR,

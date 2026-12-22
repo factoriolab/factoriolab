@@ -1,6 +1,5 @@
 import { DialogRef } from '@angular/cdk/dialog';
 import {
-  ChangeDetectionStrategy,
   ChangeDetectorRef,
   Component,
   inject,
@@ -44,7 +43,6 @@ import { PrecisionExamplePipe } from './precision-example-pipe';
     TranslatePipe,
   ],
   templateUrl: './columns-dialog.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex flex-col gap-3 overflow-hidden p-3 pt-0 sm:gap-6 sm:p-6 sm:pt-0',

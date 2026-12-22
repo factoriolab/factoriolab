@@ -1,6 +1,6 @@
 import { DialogRef } from '@angular/cdk/dialog';
 import { KeyValuePipe } from '@angular/common';
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { faCheck } from '@fortawesome/free-solid-svg-icons';
 
 import { Button } from '~/components/button/button';
@@ -13,7 +13,6 @@ import { TranslatePipe } from '~/translate/translate-pipe';
   imports: [KeyValuePipe, Button, TranslatePipe],
   templateUrl: './versions-dialog.html',
   styleUrl: './versions-dialog.css',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     class:
       'flex w-md max-w-full flex-col gap-3 overflow-hidden p-3 pt-0 sm:gap-6 sm:p-6 sm:pt-0',

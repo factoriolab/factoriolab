@@ -1,9 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  computed,
-  input,
-} from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import {
   FaIconComponent,
   IconDefinition,
@@ -85,7 +80,6 @@ const alignClassMap: Record<'left' | 'center' | 'right', string> = {
   exportAs: 'labButton',
   imports: [FaIconComponent, Icon, TranslatePipe],
   templateUrl: './button.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     '[class]': 'hostClass()',
     '[attr.disabled]': 'disabled() ? true : null',

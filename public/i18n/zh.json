@@ -116,6 +116,7 @@
     "modules": "插件",
     "name": "名称",
     "neighborBonus": "Neighbor bonus",
+    "noEntriesFound": "No entries found",
     "notFound": "没有找到",
     "numberStacks": "{{ value }} stacks",
     "overclock": "超频",
@@ -156,6 +157,7 @@
     "unlockRecipe": "Unlock recipe",
     "unlockedBy": "解锁自",
     "unlockedRecipes": "成果",
+    "usageFactor": "Usage factor",
     "value": "Value",
     "wagon": "Wagon",
     "wagons": "Wagons"
