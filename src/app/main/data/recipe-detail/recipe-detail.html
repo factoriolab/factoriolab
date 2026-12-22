@@ -196,10 +196,16 @@
           <td>{{ obj.usage | usage }}</td>
         </tr>
       }
-      @if (obj.flags) {
+      @if (obj.flags.size) {
         <tr>
           <th>{{ 'data.flags' | translate }}</th>
           <td>{{ obj.flags | join }}</td>
+        </tr>
+      }
+      @if (obj.usageFactor) {
+        <tr>
+          <th>{{ 'data.usageFactor' | translate }}</th>
+          <td>{{ obj.usageFactor.toString() }}</td>
         </tr>
       }
       @if (recipeSettings(); as recipeSettings) {
