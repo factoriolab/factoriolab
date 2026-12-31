@@ -306,11 +306,12 @@ export function getMachinePollution(
 export function getMachineSilo(
   proto: D.MachineProto,
   dataRaw: D.DataRawDump,
+  quality?: M.QualityPrototype,
 ): SiloJson | undefined {
   if (M.isRocketSiloPrototype(proto)) {
     return {
       parts: proto.rocket_parts_required,
-      launch: getRocketLaunchTime(proto, dataRaw),
+      launch: getRocketLaunchTime(proto, dataRaw, quality?.level),
       buffered: true,
     };
   }
@@ -565,6 +566,7 @@ export function getDefaultMultiplier(proto: M.QualityPrototype): number {
 export function getRocketLaunchTime(
   proto: M.RocketSiloPrototype,
   dataRaw: D.DataRawDump,
+  qualityLevel = 0,
 ): number {
   const rocket = dataRaw['rocket-silo-rocket'][proto.rocket_entity];
 
@@ -575,13 +577,23 @@ export function getRocketLaunchTime(
   // Doors opened
   launch += (proto.rocket_rising_delay ?? 30) + 1;
   // Rocket rising
-  launch += 1 / rocket.rising_speed + 1;
+  const risingSpeed =
+    rocket.rising_speed *
+    (1 +
+      (proto.rocket_rising_speed_modifier_per_quality_level ?? 0) *
+        qualityLevel);
+  launch += 1 / risingSpeed + 1;
   // Rocket ready
   launch += 14; // Estimate for satellite inserter swing time
   // Launch started
   launch += (proto.launch_wait_time ?? 120) + 1;
   // Engine starting
-  launch += 1 / rocket.engine_starting_speed + 1;
+  const engineStartingSpeed =
+    rocket.engine_starting_speed *
+    (1 +
+      (proto.rocket_engine_starting_speed_modifier_per_quality_level ?? 0) *
+        qualityLevel);
+  launch += 1 / engineStartingSpeed + 1;
   // Rocket flying
   const rocketFlightThreshold = 0.5;
   launch +=

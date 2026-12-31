@@ -691,6 +691,9 @@ async function processMod(): Promise<void> {
         const pollution = getMachinePollution(proto, quality);
         if (pollution !== machine.pollution) variant.pollution = pollution;
 
+        const silo = getMachineSilo(proto, dataRaw, quality);
+        if (silo && silo.launch !== machine.silo?.launch) variant.silo = silo;
+
         if (Object.keys(variant).length) qualityRecord[quality.name] = variant;
       }
 
