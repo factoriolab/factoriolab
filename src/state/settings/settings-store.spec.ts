@@ -1,7 +1,10 @@
 import { TestBed } from '@angular/core/testing';
 
+import qualityData from '/public/data/2q1/data.json';
+import spaceAgeData from '/public/data/2x1/data.json';
 import { CUSTOM_MOD, Game } from '~/data/game';
 import { gameInfo } from '~/data/game-info';
+import { ModData } from '~/data/schema/mod-data';
 import { QualityJson } from '~/data/schema/quality';
 import { rational } from '~/rational/rational';
 import { ItemId } from '~/tests/item-id';
@@ -677,6 +680,24 @@ describe('SettingsStore', () => {
       expect(result.moduleRecord['id(1)']).toBeDefined();
       expect(result.beltRecord['id(1)']).toBeDefined();
       expect(result.wagonRecord['id(1)']).toBeDefined();
+    });
+
+    it('should shorten rocket launches for higher quality silos in 2.1', () => {
+      for (const data of [qualityData, spaceAgeData]) {
+        const { machineRecord } = service['computeDataset'](
+          mockModInfo,
+          data as unknown as ModData,
+          undefined,
+          undefined,
+          'factorio',
+        );
+        const normal = machineRecord[ItemId.RocketSilo].silo!;
+        expect(normal.launch).toEqual(rational(1561n, 60n));
+        expect(machineRecord['rocket-silo(5)'].silo).toEqual({
+          ...normal,
+          launch: rational(1153n, 60n),
+        });
+      }
     });
 
     it('should use the correct file for custom data', () => {
